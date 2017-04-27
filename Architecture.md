@@ -114,6 +114,4 @@ __<NEED TO COMPLETE THIS>__
 ![Flow of Messages](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/flowOfMessages.png)
 
 ### High Level Architecture of Phoenix
-![High Level Architecture of Phoenix](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/highLevelArch.png)
-
 ![High Level Architecture of Phoenix](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/highLevelArch.png) 
