@@ -5,7 +5,7 @@ The key advantage of using an agent based system to represent a complex system i
 
 ## Broad parts of an Agent Based Simulation Platform
 
-### Agent Definition Mechanism ==
+### Agent Definition Mechanism
 Agent based simulation frameworks provide a template for defining a wide variety of agent types. An agent of a particular type has a set of goals and can perform a set of defined actions. At any given point of time there may be different types of agents and any number of individual agents of the same or different type present in a system.
 
 Agents can perform a set of actions, each of which will change the state of the system. The agents perform these actions in order to achieve their individual goals or objectives. The choice of the action depends on the type of agent defined, its constraints and incentives. Thus, by defining different goals for the agents and varying their actions and other parameters, different types of agents can be defined. The agent platform must enable the definition and creation of a number of agent types, and a large number of agents of each type.
