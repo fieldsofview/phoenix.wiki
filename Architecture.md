@@ -97,9 +97,7 @@ This defines the parameters of the input queue.
 __<NEED TO COMPLETE THIS>__
 
 ## High Level Diagrams
-
-### General Structure of An Agent
-![General Structure of An Agent](agentStructure.png)
+![General Structure of An Agent](https://raw.github.com/fieldsofview/phoenix/master/doc/images/arch/agentStructure.png)
 
 ### Types of universes that an agent can occupy
 ![Types of universes that an agent can occupy](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/typesOfUniverse.png)
