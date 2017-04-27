@@ -99,7 +99,7 @@ __<NEED TO COMPLETE THIS>__
 ## High Level Diagrams
 
 ### General Structure of An Agent
-![General Structure of An Agent](doc/images/arch/agentStructure.png)
+![General Structure of An Agent](/doc/images/arch/agentStructure.png)
 
 ### Types of universes that an agent can occupy
 ![Types of universes that an agent can occupy](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/typesOfUniverse.png)
