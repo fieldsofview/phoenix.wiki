@@ -97,19 +97,10 @@ This defines the parameters of the input queue.
 __<NEED TO COMPLETE THIS>__
 
 ## High Level Diagrams
+
 ![General Structure of An Agent](https://raw.github.com/fieldsofview/phoenix/master/doc/images/arch/agentStructure.png)
-
-### Types of universes that an agent can occupy
-![Types of universes that an agent can occupy](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/typesOfUniverse.png)
-
-### Structure of an Agent Controller
-![Structure of an Agent Controller](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/structureOfAC.png)  
-
-### Structure of an Agent Controller Network
-![Structure of an Agent Controller Network](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/structureOfACNetwork.png)
-
-### Flow of Messages
-![Flow of Messages](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/flowOfMessages.png)
-
-### High Level Architecture of Phoenix
-![High Level Architecture of Phoenix](https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/highLevelArch.png) 
+![Types of universes that an agent can occupy](https://raw.github.com/fieldsofview/phoenix/master/doc/images/arch/typesOfUniverse.png)
+![Structure of an Agent Controller](https://raw.github.com/fieldsofview/phoenix/master/doc/images/arch/structureOfAC.png)  
+![Structure of an Agent Controller Network](https://raw.github.com/fieldsofview/phoenix/master/doc/images/arch/structureOfACNetwork.png)
+![Flow of Messages](https://raw.github.com/fieldsofview/phoenix/master/doc/images/arch/flowOfMessages.png)
+![High Level Architecture of Phoenix](https://raw.github.com/fieldsofview/phoenix/master/doc/images/arch/highLevelArch.png)
