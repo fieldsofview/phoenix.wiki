@@ -98,16 +98,20 @@ __<NEED TO COMPLETE THIS>__
 
 ## High Level Diagrams
 
+### General Structure of An Agent
+[[https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/agentStructure.png | alt="General Structure of An Agent"]]
 
+### Types of universes that an agent can occupy
+[[https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/typesOfUniverse.png | alt="Types of universes that an agent can occupy"]]
 
-{{agentStructure.png | General Structure of An Agent}}
+### Structure of an Agent Controller
+[[https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/structureOfAC.png | alt="Structure of an Agent Controller"]]
 
-{{typesOfUniverse.png | Types of universes that an agent can occupy}}
+### Structure of an Agent Controller Network
+[[https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/structureOfACNetwork.png | alt="Structure of an Agent Controller Network"]]
 
-{{structureOfAC.png | Structure of an Agent Controller}}
+### Flow of Messages
+[[https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/flowOfMessages.png | alt="Flow of Messages"]]
 
-{{structureOfACNetwork.png | Structure of an Agent Controller Network}}
-
-{{flowOfMessages.png | Flow of Messages}}
-
-{{highLevelArch.png | High Level Architecture of Phoenix}}
+### High Level Architecture of Phoenix
+[[https://github.com/fieldsofview/phoenix/tree/master/doc/images/arch/highLevelArch.png | alt="High Level Architecture of Phoenix"]]
